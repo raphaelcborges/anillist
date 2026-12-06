@@ -1,5 +1,5 @@
 {
-  "updated": "06/12/2026  12:01",
+  "updated": "06/12/2026  19:34",
   "users": [
     "CianBrz",
     "BingoRTv",
@@ -14134,6 +14134,26 @@
       }
     },
     {
+      "id": "210482",
+      "anilistId": 210482,
+      "malId": 61469,
+      "title": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210482-P1VNKbqdJ6Zj.jpg",
+      "source": "AniList",
+      "statuses": {
+        "CianBrz": "Assistindo",
+        "BingoRTv": "-",
+        "Dioo": "-",
+        "Gumya": "-",
+        "Jotalhos": "Assistido",
+        "niccname": "-",
+        "ViniAxd": "Assistindo",
+        "SleepyGT": "-",
+        "Cafito": "-",
+        "KakaCrads": "-"
+      }
+    },
+    {
       "id": "11577",
       "anilistId": 11577,
       "malId": 11577,
@@ -18634,20 +18654,20 @@
       }
     },
     {
-      "id": "210482",
-      "anilistId": 210482,
-      "malId": 61469,
-      "title": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210482-P1VNKbqdJ6Zj.jpg",
+      "id": "220622",
+      "anilistId": 220622,
+      "malId": null,
+      "title": "STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220622-hndO4F9uiIRV.jpg",
       "source": "AniList",
       "statuses": {
-        "CianBrz": "Assistindo",
+        "CianBrz": "-",
         "BingoRTv": "-",
         "Dioo": "-",
         "Gumya": "-",
-        "Jotalhos": "Assistindo",
+        "Jotalhos": "Planejando",
         "niccname": "-",
-        "ViniAxd": "Assistindo",
+        "ViniAxd": "-",
         "SleepyGT": "-",
         "Cafito": "-",
         "KakaCrads": "-"
@@ -19375,7 +19395,7 @@
     }
   ],
   "summary": {
-    "total_unique": 968,
+    "total_unique": 969,
     "all_watched_by_all": 0
   }
 }
