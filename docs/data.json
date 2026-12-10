@@ -1,5 +1,5 @@
 {
-  "updated": "09/12/2026  11:04",
+  "updated": "10/12/2026  02:24",
   "users": [
     "CianBrz",
     "BingoRTv",
@@ -11314,6 +11314,26 @@
       }
     },
     {
+      "id": "174788",
+      "anilistId": 174788,
+      "malId": 58125,
+      "title": "LOOK BACK",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174788-9LsUnn0oEppv.jpg",
+      "source": "AniList",
+      "statuses": {
+        "CianBrz": "-",
+        "BingoRTv": "-",
+        "Dioo": "-",
+        "Gumya": "-",
+        "Jotalhos": "-",
+        "niccname": "-",
+        "ViniAxd": "-",
+        "SleepyGT": "Assistido",
+        "Cafito": "-",
+        "KakaCrads": "-"
+      }
+    },
+    {
       "id": "106918",
       "anilistId": 106918,
       "malId": 38959,
@@ -19395,7 +19415,7 @@
     }
   ],
   "summary": {
-    "total_unique": 969,
+    "total_unique": 970,
     "all_watched_by_all": 0
   }
 }
