@@ -1,5 +1,5 @@
 {
-  "updated": "13/12/2026  21:36",
+  "updated": "14/12/2026  12:08",
   "users": [
     "CianBrz",
     "BingoRTv",
@@ -9639,6 +9639,26 @@
       "malId": 22265,
       "title": "Free! -Eternal Summer-",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20614-Dr962gTXZzMs.png",
+      "source": "AniList",
+      "statuses": {
+        "CianBrz": "-",
+        "BingoRTv": "-",
+        "Dioo": "-",
+        "Gumya": "-",
+        "Jotalhos": "Assistido",
+        "niccname": "-",
+        "ViniAxd": "-",
+        "SleepyGT": "-",
+        "Cafito": "-",
+        "KakaCrads": "-"
+      }
+    },
+    {
+      "id": "430",
+      "anilistId": 430,
+      "malId": 430,
+      "title": "Fullmetal Alchemist: The Movie - Conqueror of Shamballa",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx430-Fx7lVxpcwArH.jpg",
       "source": "AniList",
       "statuses": {
         "CianBrz": "-",
@@ -19415,7 +19435,7 @@
     }
   ],
   "summary": {
-    "total_unique": 970,
+    "total_unique": 971,
     "all_watched_by_all": 0
   }
 }
