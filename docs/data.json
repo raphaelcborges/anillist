@@ -1,5 +1,5 @@
 {
-  "updated": "17/12/2026  22:08",
+  "updated": "18/12/2026  04:38",
   "users": [
     "CianBrz",
     "BingoRTv",
@@ -18134,26 +18134,6 @@
       }
     },
     {
-      "id": "181951",
-      "anilistId": 181951,
-      "malId": 59928,
-      "title": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181951-jTcWy5CUkS7L.jpg",
-      "source": "AniList",
-      "statuses": {
-        "CianBrz": "-",
-        "BingoRTv": "Planejando",
-        "Dioo": "-",
-        "Gumya": "-",
-        "Jotalhos": "-",
-        "niccname": "-",
-        "ViniAxd": "-",
-        "SleepyGT": "-",
-        "Cafito": "-",
-        "KakaCrads": "-"
-      }
-    },
-    {
       "id": "124675",
       "anilistId": 124675,
       "malId": 43007,
@@ -18683,6 +18663,26 @@
       "statuses": {
         "CianBrz": "-",
         "BingoRTv": "Pausado",
+        "Dioo": "-",
+        "Gumya": "-",
+        "Jotalhos": "-",
+        "niccname": "-",
+        "ViniAxd": "-",
+        "SleepyGT": "-",
+        "Cafito": "-",
+        "KakaCrads": "-"
+      }
+    },
+    {
+      "id": "181951",
+      "anilistId": 181951,
+      "malId": 59928,
+      "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181951-jTcWy5CUkS7L.jpg",
+      "source": "AniList",
+      "statuses": {
+        "CianBrz": "-",
+        "BingoRTv": "Planejando",
         "Dioo": "-",
         "Gumya": "-",
         "Jotalhos": "-",
