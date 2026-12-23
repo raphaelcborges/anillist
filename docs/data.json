@@ -1,5 +1,5 @@
 {
-  "updated": "23/12/2026  13:12",
+  "updated": "23/12/2026  18:46",
   "users": [
     "CianBrz",
     "BingoRTv",
@@ -9470,6 +9470,26 @@
         "ViniAxd": "-",
         "SleepyGT": "-",
         "Cafito": "Assistindo",
+        "KakaCrads": "-"
+      }
+    },
+    {
+      "id": "139095",
+      "anilistId": 139095,
+      "malId": 49785,
+      "title": "FAIRY TAIL 100 YEARS QUEST",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx139095-xXcToL6L4vuv.jpg",
+      "source": "AniList",
+      "statuses": {
+        "CianBrz": "-",
+        "BingoRTv": "-",
+        "Dioo": "Assistido",
+        "Gumya": "-",
+        "Jotalhos": "-",
+        "niccname": "-",
+        "ViniAxd": "-",
+        "SleepyGT": "-",
+        "Cafito": "-",
         "KakaCrads": "-"
       }
     },
@@ -19435,7 +19455,7 @@
     }
   ],
   "summary": {
-    "total_unique": 971,
+    "total_unique": 972,
     "all_watched_by_all": 0
   }
 }
